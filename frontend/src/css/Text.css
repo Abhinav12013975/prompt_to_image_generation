@@ -1,0 +1,68 @@
+/* Text.css - Clean, simple, easy on the eyes */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+  }
+  
+  #textInputContainer {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+  }
+  
+  #title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .textInputField {
+    width: 90%;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+  }
+  
+  .primaryBtn {
+    padding: 10px 20px;
+    margin: 5px 5px 0 0;
+    border: none;
+    border-radius: 5px;
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .primaryBtn:hover {
+    background-color: #45a049;
+  }
+  
+  .enhancedPromptBox {
+    background-color: #e8f5e9;
+    border-left: 4px solid orange;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+  }
+  
+  #imageContainer {
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  #generatedImage {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  
